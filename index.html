@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kazim | Web Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="header" id="top">
+    <nav class="nav">
+      <div class="nav__logo">Kazim<span>.</span></div>
+      <button class="nav__toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__content container">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Hello, I’m</p>
+          <h1 class="hero__title">Kazim</h1>
+          <h2 class="hero__subtitle">Web Developer</h2>
+          <p class="hero__description">
+            I build clean, modern, and responsive websites with a focus on smooth user experience and performance.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View Projects</a>
+            <a href="#contact" class="btn btn--ghost">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__glow"></div>
+          <div class="hero__card">
+            <p class="hero__badge">Available for freelance</p>
+            <p class="hero__stack">HTML • CSS • JavaScript</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container section__inner">
+        <div class="section__header">
+          <h2 class="section__title">About Me</h2>
+          <p class="section__subtitle">
+            A quick introduction.
+          </p>
+        </div>
+        <div class="about__grid">
+          <p>
+            I’m Kazim, a passionate web developer who enjoys turning ideas into beautiful, functional interfaces.
+            I love working with modern web technologies and always aim to create experiences that feel fast, intuitive,
+            and visually engaging.
+          </p>
+          <p>
+            When I’m not coding, I’m learning new tools, exploring UI/UX trends, and improving my problem‑solving skills.
+            I’m always excited to collaborate on new projects and bring creative concepts to life on the web.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container section__inner">
+        <div class="section__header">
+          <h2 class="section__title">Skills</h2>
+          <p class="section__subtitle">
+            Tools I use to build the web.
+          </p>
+        </div>
+        <div class="skills__grid">
+          <div class="chip">HTML</div>
+          <div class="chip">CSS</div>
+          <div class="chip">JavaScript</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container section__inner">
+        <div class="section__header">
+          <h2 class="section__title">Projects</h2>
+          <p class="section__subtitle">
+            A few examples of my work.
+          </p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card__pill">Featured</div>
+            <h3 class="card__title">Modern Landing Page</h3>
+            <p class="card__text">
+              A sleek multi‑section landing page with smooth scrolling, responsive layout, and animated call‑to‑action elements.
+            </p>
+            <p class="card__tags">HTML • CSS • JavaScript</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Portfolio Template</h3>
+            <p class="card__text">
+              A clean, dark‑mode personal portfolio template optimized for mobile and built with a component‑based approach.
+            </p>
+            <p class="card__tags">HTML • CSS</p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Interactive Gallery</h3>
+            <p class="card__text">
+              An interactive image gallery with filtering, hover effects, and smooth transitions for a better browsing experience.
+            </p>
+            <p class="card__tags">JavaScript • Animations</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container section__inner">
+        <div class="section__header">
+          <h2 class="section__title">Contact</h2>
+          <p class="section__subtitle">
+            Let’s build something together.
+          </p>
+        </div>
+        <div class="contact__grid">
+          <p>
+            Have an idea, a project, or just want to say hi? Fill out the form and I’ll get back to you as soon as I can.
+          </p>
+          <form class="form" id="contact-form">
+            <div class="form__group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form__group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <p class="form__status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Kazim. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
