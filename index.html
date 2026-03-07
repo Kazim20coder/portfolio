@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,8 +8,10 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
 </head>
+
 <body>
   <header class="header" id="top">
     <nav class="nav">
@@ -69,7 +72,8 @@
             and visually engaging.
           </p>
           <p>
-            When I’m not coding, I’m learning new tools, exploring UI/UX trends, and improving my problem‑solving skills.
+            When I’m not coding, I’m learning new tools, exploring UI/UX trends, and improving my problem‑solving
+            skills.
             I’m always excited to collaborate on new projects and bring creative concepts to life on the web.
           </p>
         </div>
@@ -104,28 +108,39 @@
         </div>
         <div class="cards">
           <article class="card">
-            <div class="card__pill">Featured</div>
-            <h3 class="card__title">Modern Landing Page</h3>
-            <p class="card__text">
-              A sleek multi‑section landing page with smooth scrolling, responsive layout, and animated call‑to‑action elements.
-            </p>
-            <p class="card__tags">HTML • CSS • JavaScript</p>
+            <img src="assets/image.png" alt="Pro Profile Enhancements" class="card__image" />
+            <div class="card__content">
+              <div class="card__pill">Featured</div>
+              <h3 class="card__title">Pro Profile Enhancements</h3>
+              <p class="card__text">
+                A comprehensive set of enhancements for professional user profiles, including portfolio image galleries
+                and customer reviews.
+              </p>
+              <p class="card__tags">Next.js • TailwindCSS • Prisma</p>
+            </div>
           </article>
 
           <article class="card">
-            <h3 class="card__title">Portfolio Template</h3>
-            <p class="card__text">
-              A clean, dark‑mode personal portfolio template optimized for mobile and built with a component‑based approach.
-            </p>
-            <p class="card__tags">HTML • CSS</p>
+            <img src="assets/image copy.png" alt="UstaTap Text Contrast" class="card__image" />
+            <div class="card__content">
+              <h3 class="card__title">UstaTap Text Contrast</h3>
+              <p class="card__text">
+                Maximizing text contrast and readability across the entire application for a highly legible and
+                professional appearance.
+              </p>
+              <p class="card__tags">CSS • UI/UX</p>
+            </div>
           </article>
 
           <article class="card">
-            <h3 class="card__title">Interactive Gallery</h3>
-            <p class="card__text">
-              An interactive image gallery with filtering, hover effects, and smooth transitions for a better browsing experience.
-            </p>
-            <p class="card__tags">JavaScript • Animations</p>
+            <div class="card__content">
+              <h3 class="card__title">Modern Landing Page</h3>
+              <p class="card__text">
+                A sleek multi‑section landing page with smooth scrolling, responsive layout, and animated call‑to‑action
+                elements.
+              </p>
+              <p class="card__tags">HTML • CSS • JavaScript</p>
+            </div>
           </article>
         </div>
       </div>
@@ -142,7 +157,8 @@
         </div>
         <div class="contact__grid">
           <p>
-            Have an idea, a project, or just want to say hi? Fill out the form and I’ll get back to you as soon as I can.
+            Have an idea, a project, or just want to say hi? Fill out the form and I’ll get back to you as soon as I
+            can.
           </p>
           <form class="form" id="contact-form">
             <div class="form__group">
@@ -155,7 +171,8 @@
             </div>
             <div class="form__group">
               <label for="message">Message</label>
-              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project" required></textarea>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project"
+                required></textarea>
             </div>
             <button type="submit" class="btn btn--primary btn--full">Send Message</button>
             <p class="form__status" id="form-status" aria-live="polite"></p>
@@ -173,4 +190,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
